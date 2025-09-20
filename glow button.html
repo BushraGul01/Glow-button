@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Button</title>
+    <style>
+        .main{
+    display: flex;
+}
+.main button{
+    margin: 380px 525px;
+    padding: 25px 25px;
+    border: none;
+    border-radius: 70px;
+    font-size: 15px;
+    font-weight: bold;
+    word-spacing: 2px;
+    font-family: sans-serif;
+    color: white;
+    background: black;
+    position: relative;
+    display: inline-flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.main button::after{
+    content: '';
+    position: absolute;
+    height: 108%;
+    width: 103%;
+    border-radius: 70px;
+    background-image: linear-gradient(to bottom right,gold,rgb(58, 58, 207));    /*Linear gradient property*/
+    z-index: -1;
+}
+
+.main button:hover{
+    z-index: 0;
+    box-shadow: 40px 0px 100px gold,-40px 0px 100px rgb(58, 58, 207);
+}
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div><a href=""><button>Hover Me!</button></a></div>
+    </div>
+</body>
+</html>
